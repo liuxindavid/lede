@@ -31,7 +31,6 @@ jobs:
           git remote add upstream https://github.com/coolsnowwolf/lede.git
 
           git fetch upstream --prune
-          git fetch upstream --tags --force
 
           # 同步上游 master 分支，但保留你自己的 workflow
           git checkout upstream/master -- . ':(exclude).github/workflows'
@@ -45,4 +44,3 @@ jobs:
           fi
 
           git push origin HEAD:main
-          git push origin --tags --force
